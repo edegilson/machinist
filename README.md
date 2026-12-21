@@ -15,7 +15,7 @@ early-access, open-source software.
 - **Steps you define.** A pipeline is a list of steps: clone, implement, open a
   pull request, check risk with a merge gate, and merge — or add a second-model review step,
   pause at an explicit approval gate (`gate:`), and chain downstream jobs with `trigger:` and
-  `on_merge:`. Each step runs an agent (`claude`, `codex`, `pi`, or `agy`, with its own model
+  `on_merge:`. Each step runs an agent (`claude`, `codex`, `grok`, `pi`, or `agy`, with its own model
   and prompt) or a shell command. A test step is a check an agent cannot skip. See
   [Pipeline recipes](docs/pipelines.md).
 - **Any trigger.** The web app (**New job** and **Automations**),
@@ -61,7 +61,7 @@ machinist update --nightly  # latest nightly build (alias: machinist upgrade)
 This runs the control plane and one local runner on your machine using the `machinist` binary
 from [Install](#install) (to build from source instead, see [Development](docs/development.md)).
 You need Git, the GitHub CLI signed in with `gh auth login`, and a supported coding agent CLI on
-your `PATH` (`claude`, `codex`, `pi`, or `agy`). Give the GitHub CLI the `workflow` scope too, so
+your `PATH` (`claude`, `codex`, `grok`, `pi`, or `agy`). Give the GitHub CLI the `workflow` scope too, so
 jobs can push changes to `.github/workflows/`:
 
 ```sh

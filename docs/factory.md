@@ -555,6 +555,7 @@ tokens and cost the harness reports. The step fails when the agent exits non-zer
 | --- | --- |
 | `claude` | `claude --print --output-format stream-json` with the system prompt appended to Claude Code's own |
 | `codex` | `codex exec --json`, with the system prompt first in the message, since Codex takes no separate one |
+| `grok` | xAI's Grok Build CLI: `grok -p --output-format streaming-messages-json --always-approve` with the system prompt appended to Grok's own through `--rules`. Grok models such as `grok-4.7`. A subscription login (`grok login`) reports tokens but no cost; an API key (`GROK_CODE_XAI_API_KEY`) reports both |
 | `pi` | `pi --print --mode json --no-session` with the system prompt appended to Pi's own |
 | `agy` | Google's Antigravity CLI: `agy --print <prompt> --output-format stream-json --dangerously-skip-permissions`, with the system prompt first in the prompt, since agy takes no separate one. Gemini models such as `gemini-4-neon-high`. agy reports tokens but no cost |
 

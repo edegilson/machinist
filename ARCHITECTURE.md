@@ -247,7 +247,7 @@ internal/agentrunner   runner daemon and local, Docker and Kubernetes executors
 internal/dockerrunner  hardened Docker / gVisor container execution and live event streaming
 internal/kuberunner    gVisor Jobs, egress proxy, live event streaming and in-Job sandbox
 internal/runner        workspaces, steps, process supervision and the event log
-internal/harness       agent files and Claude Code, Codex, Pi and agy commands and stream formatters
+internal/harness       agent files and Claude Code, Codex, Grok, Pi and agy commands and stream formatters
 internal/protocol      wire types shared between control plane and runners
 internal/triggers      cron schedule parsing
 internal/updater       self-update for stable and nightly releases
